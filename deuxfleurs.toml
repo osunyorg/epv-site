@@ -2671,10 +2671,6 @@ from = "/en/organizations/categories/products/art-patrimoine/restauration-du-pat
 to = "/en/organizations/categories/products/restauration-du-patrimoine/restauration-de-sites-historiques-patrimoniaux/"
 
 [[redirects]]
-from = "/fr/equipe/julie-guillot/index.html"
-to = "/fr/equipe/reseau-excellence/"
-
-[[redirects]]
 from = "/en/lassociation/reseau-excellence-in-france/reseau-excellence-grand-est/index.html"
 to = "/en/lassociation/reseau-excellence-in-france/grand-est/"
 
@@ -5485,10 +5481,6 @@ to = "/fr/organisations/categories/produits/maquette-prototypage/"
 [[redirects]]
 from = "/fr/notre-organisation-annuaire/astier-de-villatte/index.html"
 to = "/fr/organisations/astier-de-villatte/"
-
-[[redirects]]
-from = "/fr/equipe/julie-guillot/actualites/index.html"
-to = "/fr/equipe/reseau-excellence/actualites/"
 
 [[redirects]]
 from = "/en/organizations/categories/type-dorganisation/partenaires/index.html"
