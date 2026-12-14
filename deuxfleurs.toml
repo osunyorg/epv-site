@@ -5435,6 +5435,10 @@ from = "/en/posts/2024-03-01-32-nouveaux-laureats-du-label-entreprises-du-patrim
 to = "/en/news/2024-03-01-32-nouveaux-laureats-du-label-entreprises-du-patrimoine-vivant-en-hauts-de-france/"
 
 [[redirects]]
+from = "/fr/agenda/2027/inauguration-exposition-lart-du-faire-le-bon-marche/index.html"
+to = "/fr/agenda/2027/lart-du-faire-le-bon-marche/"
+
+[[redirects]]
 from = "/fr/organisations/categories/produits/maison-decoration/rideaux-stores-habillage-de-fenetres/rideaux-sur-mesure/index.html"
 to = "/fr/organisations/categories/produits/rideaux-stores-habillage-de-fenetres/rideaux-sur-mesure/"
 
